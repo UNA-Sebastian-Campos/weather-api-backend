@@ -1,0 +1,37 @@
+# Stack
+.stack-work/
+.stack-root/
+*.cabal
+cabal.project.local
+
+# Haskell
+dist/
+dist-newstyle/
+cabal-dev/
+*.o
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+.hpc
+.hsenv
+.cabal-sandbox/
+cabal.sandbox.config
+*.prof
+*.aux
+*.hp
+*.eventlog
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de entorno 
+.env
+
+# Archivos de IDE
+.idea/
+.vscode/
+*.swp
+*.swo
